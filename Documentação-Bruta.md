@@ -104,7 +104,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ## 2.2 Diagrama de Classes de interação
 
-![https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_de_classes_interacao.png](Diagrama de classes interação)
+![Diagrama de classes interação](https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_de_classes_interacao.png)
 
 ## 2.3 Diagrama de Sequência – Inserir dinheiro
 
