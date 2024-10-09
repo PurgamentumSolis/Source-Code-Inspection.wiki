@@ -13,6 +13,8 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
             
 ## 1.2 Diagrama dos Casos de Uso
 
+![Diagrama de caso de uso](https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_caso_de_uso.png)
+
 ## 1.3 Especificação dos Casos de Uso
 
 ### 1.3.1 CSU01 – Inserir dinheiro
@@ -97,9 +99,24 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 # 1  Projeto Orientado a Objetos
 
 ## 2.1 Diagrama de Classes Principal
+
+![Diagrama de classes principal](https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_de_classes_principal.png)
+
 ## 2.2 Diagrama de Classes de interação
+
+![https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_de_classes_interacao.png](Diagrama de classes interação)
+
 ## 2.3 Diagrama de Sequência – Inserir dinheiro
+
+![Diagrama de sequência - inserir dinheiro](https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_de_sequencia_inserir_dinheiro.png)
+
 ## 2.4 Diagrama de Sequência – Solicitar bilhete
+
+![https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_de_sequencia_solicitar_bilhete.png](Diagrama de sequência solicitar bilhete)
+
 ## 2.5 Diagrama de Sequência – Solicitar troco
+
+![Diagrama de sequência solicitar troco](https://github.com/PurgamentumSolis/Source-Code-Inspection/blob/master/img/diagrama_de_sequencia_solicitar_troco.png)
+
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
